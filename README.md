@@ -14,3 +14,7 @@ Enter expressions like 12 + 3. Use ans to reuse the last result.
 python -m unittest
 
 ```
+
+## Author
+
+Haileamlak Gashaw Alebachew @[github.com/Hailion/](https://github.com/Hailion/Syntecxhub_Simple_Calculator)
